@@ -1,9 +1,11 @@
 ---
 title: 'US Stock Market Holidays 2026–2027 (NYSE and Nasdaq)'
-description: 'Check NYSE and Nasdaq holiday closures, Thanksgiving and Christmas early closes, and regular US stock market hours for 2026 and 2027.'
+description: 'NYSE and Nasdaq close at 1 p.m. Eastern on December 24, 2026, and are closed December 25. See the full 2026 and 2027 schedule.'
+seoDescription: 'Check NYSE and Nasdaq holiday closures, Thanksgiving and Christmas early closes, and regular US stock market hours for 2026 and 2027.'
 section: 'learn'
 category: 'Market calendar'
 date: '2026-11-09'
+updated: '2026-11-29'
 image: 'exchange'
 imageAlt: 'The New York Stock Exchange facade with American flags'
 imageCredit:
@@ -13,21 +15,25 @@ order: 0.2
 sources:
   - title: 'NYSE: official holidays and trading hours, 2026–2028'
     url: 'https://www.nyse.com/trade/hours-calendars'
-  - title: 'Nasdaq Trader: equity and options holiday schedule'
-    url: 'https://nasdaqtrader.com/Trader.aspx?id=Calendar'
+  - title: 'Nasdaq: US stock market holiday schedule'
+    url: 'https://www.nasdaq.com/market-activity/stock-market-holiday-schedule'
 ---
+
+## Is the stock market open on Christmas Eve 2026?
+
+Yes. The NYSE and Nasdaq stock markets close at **1 p.m. Eastern on Thursday, December 24, 2026**. Both exchanges are closed on **Friday, December 25**. These hours cover the regular stock session. [NYSE calendar](https://www.nyse.com/trade/hours-calendars) · [Nasdaq calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule)
 
 ## Thanksgiving and Christmas trading hours
 
-NYSE and Nasdaq close for Thanksgiving on **November 26, 2026**, then close early at **1 p.m. Eastern on November 27**. Both exchanges close early at **1 p.m. Eastern on December 24** and close all day on **December 25**.
+NYSE and Nasdaq closed for Thanksgiving on **November 26, 2026**, and closed early at **1 p.m. Eastern on November 27**.
 
 In 2027, the NYSE closes for Thanksgiving on November 25, closes at 1 p.m. Eastern on November 26, and observes Christmas with a full closure on December 24. The 2027 table below follows the published NYSE schedule.
 
-Sources: [NYSE holidays and trading hours](https://www.nyse.com/trade/hours-calendars) and the [Nasdaq trading calendar](https://nasdaqtrader.com/Trader.aspx?id=Calendar). The hours below cover regular equity sessions. Options and extended trading can follow different hours.
+Sources: [NYSE holidays and trading hours](https://www.nyse.com/trade/hours-calendars) and the [Nasdaq trading calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule). The hours below cover regular equity sessions. Options and extended trading can follow different hours.
 
 ## Stock market holidays in 2026
 
-The following are full-day closures in the [Nasdaq equity calendar](https://nasdaqtrader.com/Trader.aspx?id=Calendar). The NYSE calendar lists the same holiday dates.
+The following are full-day closures in the [Nasdaq equity calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule). The NYSE calendar lists the same holiday dates.
 
 | Holiday                                | 2026 date             |
 | -------------------------------------- | --------------------- |
