@@ -55,6 +55,6 @@ For a loss-making company, conventional P/E comparison may not be meaningful at 
 
 ## Calculate, label and investigate
 
-Use the [P/E calculator](/tools/pe-ratio-calculator/) with your own inputs and record whether the earnings are historical or estimated. The calculator does not fetch forecasts or decide which basis is appropriate.
+Use the [P/E calculator](/tools/pe-ratio-calculator/) with your own inputs and record whether the earnings are historical or estimated. The calculator does not fetch forecasts or decide which basis is appropriate. Once both figures use the same basis, learn [what makes a P/E ratio useful for a peer comparison](/learn/what-is-a-good-pe-ratio/).
 
 When using Stocker or another research app, check how each field is defined before comparing it with a number elsewhere. An unexplained difference is a question to investigate, not evidence that one provider must be wrong.
