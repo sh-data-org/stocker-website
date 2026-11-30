@@ -29,7 +29,7 @@ const inline = placement !== 'article_end';
   aria-label={inline ? 'Stocker watchlist' : 'Stocker swipe demo'}
   data-app-placement={placement}
 >
-  <div class="promo-copy">
+  <div class="promo-copy" data-nosnippet>
     <p class="promo-title">
       {
         inline
@@ -65,7 +65,7 @@ const inline = placement !== 'article_end';
       <SwipePreview controls={false} />
     )
   }
-  <div class="promo-actions">
+  <div class="promo-actions" data-nosnippet>
     <a
       class="button button-blue"
       href={appStoreUrl(Astro.url.pathname)}

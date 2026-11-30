@@ -1,6 +1,7 @@
 ---
 title: 'Spotify Premium vs. Ad-Supported Revenue and Gross Profit'
 description: 'Compare Spotify’s subscription and advertising businesses in euros, gross margin and contribution to growth, using comparable Q3 2025 and 2026 figures.'
+seoDescription: 'Spotify earned €4.49 billion from Premium and €482 million from ads in Q3 2026. Compare segment revenue, costs and gross margins using Spotify’s filing.'
 section: 'companies'
 category: 'Business models'
 date: '2026-11-18'
