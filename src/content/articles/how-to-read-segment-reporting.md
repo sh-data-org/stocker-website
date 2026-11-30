@@ -1,6 +1,7 @@
 ---
 title: 'How to read segment reporting in a 10-K'
 description: 'Find the segment note, read geographic or business-line results, and check what each measure includes.'
+seoDescription: 'Find the segment note in a 10-K, check how the company measures profit, and reconcile segment results to the consolidated total using a Costco example.'
 section: 'learn'
 category: 'Investing basics'
 date: '2026-11-14'
