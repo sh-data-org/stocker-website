@@ -1,7 +1,7 @@
 ---
 title: 'Stocks to Watch in 2027: Microsoft, Nvidia and Visa'
 description: 'Compare MSFT, NVDA and V for a 2027 watchlist using recent company results, risks and valuation questions. Build a shortlist you can revisit in Stocker.'
-seoTitle: 'Stocks to Watch in 2027: MSFT, NVDA and Visa'
+seoTitle: 'Best Stocks for 2027? Comparing Microsoft, Nvidia and Visa'
 section: 'companies'
 category: '2027 watchlist'
 cta: 'Keep MSFT, NVDA and V in one watchlist'
