@@ -43,3 +43,5 @@ Some industries require a different starting point. A property REIT, for example
 Use regular dividends on the same basis for both stocks. A **trailing yield** uses payments made over the last twelve months. An **indicated yield** annualizes the latest regular payment if it is expected to recur. Record the share-price date and dividend basis so you can compare the figures again after earnings.
 
 If one stock has a much higher yield than similar companies, look for the reason in its latest results. Then save the dividend declaration, payout ratio and next reporting date in your [stock research worksheet](/tools/research-template/). For the rest of the financials, follow the [guide to researching stocks](/learn/how-to-research-stocks/).
+
+For a side-by-side calculation using four unequal quarterly payments, see [dividend yield vs. payout ratio](/learn/dividend-yield-vs-payout-ratio/).
