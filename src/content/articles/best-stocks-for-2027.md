@@ -9,7 +9,7 @@ inlinePromo:
   description: 'Download Stocker, search MSFT, NVDA and V, and save each company. Return to their charts, earnings and news as you update your research.'
   detailsLabel: 'See how the Stocker watchlist works'
 date: '2026-11-09'
-updated: '2026-11-21'
+updated: '2026-12-22'
 image: 'dataCenter'
 imageAlt: 'Blue-lit server equipment illustrating cloud and computing infrastructure'
 imageCredit:
@@ -37,6 +37,8 @@ sources:
 | Visa (V)         | [$12.1B in net revenue](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm), up 13% year over year                                                        | Are payment activity and cross-border spending keeping pace with revenue growth?   |
 
 Microsoft Cloud and Nvidia Data Center are parts of their respective businesses. Visa’s figure covers the whole company. The dollar amounts are useful baselines for following each company over time.
+
+[What do Microsoft Cloud and Nvidia Data Center revenue actually measure?](/learn/microsoft-cloud-vs-nvidia-data-center/)
 
 ## How these companies were selected
 
