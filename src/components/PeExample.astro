@@ -1,0 +1,79 @@
+---
+import { calculatorContent } from '../lib/calculators';
+const content = calculatorContent['pe-ratio-calculator'];
+---
+
+<section
+  class="calculator-form pe-example"
+  data-pe-example
+  hidden
+  aria-label="Interactive P/E example"
+>
+  <strong>Try a profit or a loss</strong>
+  <fieldset>
+    <label>
+      {content.firstLabel}
+      <input type="number" name="price" step="any" value="30" required />
+    </label>
+    <label>
+      {content.secondLabel}
+      <input type="number" name="eps" step="any" value="-2" required />
+    </label>
+  </fieldset>
+  <div class="calculator-result" aria-live="polite" aria-atomic="true">
+    <output></output>
+    <p></p>
+  </div>
+  <small
+    >Keep the price at $30 and change earnings to −1, 0 or 3 to compare.</small
+  >
+</section>
+
+<style>
+  .pe-example[hidden] {
+    display: none;
+  }
+  .pe-example {
+    margin-block: 1.5rem;
+    gap: 16px;
+    padding: clamp(16px, 4vw, 28px);
+  }
+  .pe-example fieldset {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    gap: 14px;
+  }
+  .pe-example label {
+    min-width: 0;
+  }
+  .pe-example output {
+    font-size: clamp(20px, 3vw, 28px);
+  }
+  .pe-example p {
+    margin: 0;
+    font-size: 15px;
+  }
+  .pe-example .calculator-result {
+    min-height: auto;
+    padding: 18px;
+  }
+</style>
+
+<script>
+  import { explainPe } from '../lib/pe-example';
+
+  const example = document.querySelector<HTMLElement>('[data-pe-example]');
+  const price = example?.querySelector<HTMLInputElement>('[name="price"]');
+  const eps = example?.querySelector<HTMLInputElement>('[name="eps"]');
+  const label = example?.querySelector('output');
+  const detail = example?.querySelector('p');
+  if (example && price && eps && label && detail) {
+    const update = () => {
+      const result = explainPe(price.valueAsNumber, eps.valueAsNumber);
+      label.value = result.label;
+      detail.textContent = result.detail;
+    };
+    example.addEventListener('input', update);
+    update();
+    example.hidden = false;
+  }
+</script>

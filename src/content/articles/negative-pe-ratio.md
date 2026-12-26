@@ -1,9 +1,10 @@
 ---
-title: 'Negative P/E ratio: what it means'
-description: "Why a loss-making company may show a negative ratio, N/A, or no P/E\u2014and what to look at next."
+title: 'Negative P/E Ratio Explained: Why It Shows N/A + Examples'
+description: "Enter a share price and earnings per share to see why a negative P/E may appear as N/A. Compare a profit, a loss and zero earnings with worked examples."
 section: 'learn'
 category: 'Valuation basics'
 date: '2026-11-07'
+updated: '2026-12-26'
 image: 'research'
 imageAlt: 'Illustration of company research sheets and a magnifying glass'
 order: 2
